@@ -4,6 +4,22 @@ Data Science graduate who loves turning messy data into clear, useful insights �
 
 ---
 
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ASFIYA11&show_icons=true&theme=dark)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ASFIYA11&theme=dark)](https://git.io/streak-stats)
+![](https://komarev.com/ghpvc/?username=ASFIYA11&color=blue)
+
+---
+
+## Deployed With
+
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+---
+
 ## About Me
 
 - 🎓 B.Tech in Computer Science (Data Science), Mother Theresa Institute of Engineering and Technology, JNTUA (2022 – 2026)
